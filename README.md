@@ -2,7 +2,7 @@
 
 ## Defensive Cybersecurity | SysAdmin | Identity & Infrastructure Security
 
-i am a CompTIA-certified professional with more than 10 years of combined expierence across technical support, business operations, customer service, and leadershup in regulated environments. My technical background includes: Microsoft 365 and Entra Id administration, Windows Server, endpoint security, network infrastructure, and virtualization. 
+I am a CompTIA-certified professional with more than 10 years of combined expierence across technical support, business operations, customer service, and leadershup in regulated environments. My technical background includes: Microsoft 365 and Entra Id administration, Windows Server, endpoint security, network infrastructure, and virtualization. 
 
 Through CrashOutLabs, I document practical security implementations, infrastructure troubleshooting, and hands-on security operations labs. My professional focus is on reducing organizational risk through structured analysis, secure configuration, repeatable remediation, and clear technical documentation. 
 
